@@ -5,15 +5,15 @@ Nesta atividade, você irá fazer exercícios de programação com o objetivo de
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
+- Nome: Arthur Gomes Pereira
+- Matrícula: 924503
 
 ## Prints do console do navegador
 
-<<  COLOQUE A IMAGEM - LISTAGEM DE TÍTULOS - AQUI >>
+[LISTAGEM DE TÍTULOS](img/ListagemTitulos.png)
 
-<<  COLOQUE A IMAGEM - CÁLCULO DE MÉDIAS - AQUI >>
+[CÁLCULO DE MÉDIAS](img/Medias.png)
 
-<<  COLOQUE A IMAGEM - RESUMO DE VERIFICAÇÕES (SOME E EVERY) - AQUI >>
+[RESUMO DE VERIFICAÇÕES (SOME E EVERY)](img/someEevery.png)
 
-<<  COLOQUE A IMAGEM - PÁGINA COM O RESUMO - AQUI >>
+[PAGINA DE RESUMO](img/resumo.png)
